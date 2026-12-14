@@ -1,8 +1,8 @@
 # Demand Forecasting Module: Architecture
 
-**Project:** AI Demand Forecasting for BackCAPS Logistics bookings
-**Builds on:** *BackCAPS Logistics: Revolutionizing the Transportation Industry* (Final Year Project, BS Software Engineering, Capital University of Science and Technology)
-**Module version:** 1.0.0
+- **Project:** AI Demand Forecasting for BackCAPS Logistics bookings
+- **Builds on:** *BackCAPS Logistics: Revolutionizing the Transportation Industry* (Final Year Project, BS Software Engineering, Capital University of Science and Technology)
+- **Module version:** 1.0.0
 
 ---
 
